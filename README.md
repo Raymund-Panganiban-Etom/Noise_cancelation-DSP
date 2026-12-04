@@ -40,9 +40,14 @@
 | **Background Noise Recognition** | **Selective Noise Removal Controls** |
 | <img width="430" alt="Detected Noise Categories and Segments" src="https://github.com/user-attachments/assets/4dae2f32-efe7-4c06-a181-fbcc0f5c4ddc" /> | <img width="430" alt="Selective Noise Deletion Options" src="https://github.com/user-attachments/assets/12d6091a-9ecf-4edb-8af0-dce1ed3d8269" /> |
 
+| Web Studio & Stem Workspace | Granular Source Isolation View |
+| :---: | :---: |
+| <img width="430" alt="ClearTone Studio Interface" src="https://github.com/user-attachments/assets/34d073d2-014c-4f7b-acc4-501b03758484" /> | <img width="430" alt="Granular Source Isolation" src="https://github.com/user-attachments/assets/8c0c55fc-101e-45be-9f6c-6390e2b2166b" /> |
+
 | Stem Playback & Export View |
 | :---: |
 | <img width="600" alt="Isolated Stem Playback and Export" src="https://github.com/user-attachments/assets/a4ea4473-47f9-4ec7-9949-7d8a8b81ad2d" /> |
+
 
 ---
 
