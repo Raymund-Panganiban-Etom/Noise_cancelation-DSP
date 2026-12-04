@@ -16,14 +16,33 @@
 </p>
 
 <p align="center">
-  <a href="#-core-capabilities">Capabilities</a> •
+  <a href="#-screenshots">Screenshots</a> •
   <a href="#-signal-processing-pipeline">Pipeline</a> •
+  <a href="#-core-capabilities">Capabilities</a> •
   <a href="#-project-structure--updated-functions">Architecture</a> •
   <a href="#-installation">Installation</a> •
   <a href="#-usage">Usage</a>
 </p>
 
 </div>
+
+---
+
+**ClearTone Studio** is a CPU-only, low-RAM audio workbench that separates human speech from background audio, detects and identifies multiple distinct background sounds, isolates each detected sound into its own audio stem, and lets you either selectively remove any specific sound or export it independently.
+
+---
+
+## 🖼️ Screenshots
+
+| Desktop Studio Overview | Stem Division & Waveform View |
+| :---: | :---: |
+| <img width="430" alt="ClearTone Studio Desktop UI" src="https://github.com/user-attachments/assets/2cb9ea11-3094-489d-be2b-335265912cc4" /> | <img width="430" alt="Voice and Background Noise Stem Division" src="https://github.com/user-attachments/assets/414f8692-e4f8-40b9-a53a-6d637e1cb086" /> |
+| **Background Noise Recognition** | **Selective Noise Removal Controls** |
+| <img width="430" alt="Detected Noise Categories and Segments" src="https://github.com/user-attachments/assets/4dae2f32-efe7-4c06-a181-fbcc0f5c4ddc" /> | <img width="430" alt="Selective Noise Deletion Options" src="https://github.com/user-attachments/assets/12d6091a-9ecf-4edb-8af0-dce1ed3d8269" /> |
+
+| Stem Playback & Export View |
+| :---: |
+| <img width="600" alt="Isolated Stem Playback and Export" src="https://github.com/user-attachments/assets/a4ea4473-47f9-4ec7-9949-7d8a8b81ad2d" /> |
 
 ---
 
