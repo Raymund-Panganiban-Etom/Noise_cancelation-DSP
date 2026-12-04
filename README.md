@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Wave Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=210&section=header&text=ClearTone%20Studio&fontSize=54&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Granular%20Audio%20Source%20Separation%20%26%20Noise%20Divider&descAlignY=60&descSize=18" width="100%" alt="ClearTone Studio Banner" />
+<img src="assets/banner.svg" width="100%" alt="ClearTone Studio Banner" />
 
 <!-- Animated Typing Tagline -->
 <a href="#core-capabilities">
