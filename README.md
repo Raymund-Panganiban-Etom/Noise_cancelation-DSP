@@ -35,7 +35,7 @@
 
 <!-- Save the custom animated SVG below as assets/pipeline.svg to display the live animated waveform flow -->
 <div align="center">
-  <img src="assets/pipeline.svg" width="100%" alt="ClearTone Studio Animated Audio Separation Pipeline" />
+  <img src="assets/gemini.svg" width="100%" alt="ClearTone Studio Animated Audio Separation Pipeline" />
 </div>
 
 ```text
